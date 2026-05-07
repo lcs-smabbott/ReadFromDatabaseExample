@@ -15,7 +15,7 @@ struct HousesListView: View {
     
     // Holds the view model, to track current state of
     // data within the app
-    @State var viewModel = HouseListViewModel()
+    @State var viewModel = BookListViewModel()
     
     // MARK: Computed properties
     // Computed properties calculate or derive a value using stored properties
@@ -23,10 +23,10 @@ struct HousesListView: View {
     // The "body" property defines the user interface for this app
     var body: some View {
         NavigationStack {
-            List(viewModel.housesList) { currentHouse in
-                HouseItemView(providedHouse: currentHouse)
+            List(viewModel.books) { currentBook in
+                Text(currentBook.title)
             }
-            .navigationTitle("LCS Houses")
+            .navigationTitle("Books")
         }
     }
 }
