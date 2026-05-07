@@ -15,6 +15,13 @@
 		B8C246342FACC746008D23EC /* HouseItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C246332FACC746008D23EC /* HouseItemView.swift */; };
 		B8C246362FACC746008D23EC /* RELEASE.md in Resources */ = {isa = PBXBuildFile; fileRef = B8C246352FACC746008D23EC /* RELEASE.md */; };
 		B8C2463D2FACCB0C008D23EC /* Supabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2463C2FACCB0C008D23EC /* Supabase.swift */; };
+		B8C246402FACCBE3008D23EC /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = B8C2463F2FACCBE3008D23EC /* Auth */; };
+		B8C246422FACCBE3008D23EC /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246412FACCBE3008D23EC /* Functions */; };
+		B8C246442FACCBE3008D23EC /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246432FACCBE3008D23EC /* PostgREST */; };
+		B8C246462FACCBE3008D23EC /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246452FACCBE3008D23EC /* Realtime */; };
+		B8C246482FACCBE3008D23EC /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246472FACCBE3008D23EC /* Storage */; };
+		B8C2464A2FACCBE3008D23EC /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246492FACCBE3008D23EC /* Supabase */; };
+		B8C2464C2FACCC31008D23EC /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2464B2FACCC31008D23EC /* Book.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,6 +34,7 @@
 		B8C246332FACC746008D23EC /* HouseItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseItemView.swift; sourceTree = "<group>"; };
 		B8C246352FACC746008D23EC /* RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = RELEASE.md; sourceTree = "<group>"; };
 		B8C2463C2FACCB0C008D23EC /* Supabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Supabase.swift; sourceTree = "<group>"; };
+		B8C2464B2FACCC31008D23EC /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,6 +42,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B8C246442FACCBE3008D23EC /* PostgREST in Frameworks */,
+				B8C246422FACCBE3008D23EC /* Functions in Frameworks */,
+				B8C2464A2FACCBE3008D23EC /* Supabase in Frameworks */,
+				B8C246402FACCBE3008D23EC /* Auth in Frameworks */,
+				B8C246482FACCBE3008D23EC /* Storage in Frameworks */,
+				B8C246462FACCBE3008D23EC /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,6 +58,7 @@
 			isa = PBXGroup;
 			children = (
 				B8C246252FACC746008D23EC /* ReadFromDatabaseExample */,
+				B8C2463E2FACCBE3008D23EC /* Frameworks */,
 				B8C246242FACC746008D23EC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -74,6 +89,7 @@
 			isa = PBXGroup;
 			children = (
 				B8C2462B2FACC746008D23EC /* House.swift */,
+				B8C2464B2FACCC31008D23EC /* Book.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -103,6 +119,13 @@
 			path = Helpers;
 			sourceTree = "<group>";
 		};
+		B8C2463E2FACCBE3008D23EC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -120,6 +143,12 @@
 			);
 			name = ReadFromDatabaseExample;
 			packageProductDependencies = (
+				B8C2463F2FACCBE3008D23EC /* Auth */,
+				B8C246412FACCBE3008D23EC /* Functions */,
+				B8C246432FACCBE3008D23EC /* PostgREST */,
+				B8C246452FACCBE3008D23EC /* Realtime */,
+				B8C246472FACCBE3008D23EC /* Storage */,
+				B8C246492FACCBE3008D23EC /* Supabase */,
 			);
 			productName = ReadFromDatabaseExample;
 			productReference = B8C246232FACC746008D23EC /* ReadFromDatabaseExample.app */;
@@ -181,6 +210,7 @@
 			files = (
 				B8C246342FACC746008D23EC /* HouseItemView.swift in Sources */,
 				B8C2463D2FACCB0C008D23EC /* Supabase.swift in Sources */,
+				B8C2464C2FACCC31008D23EC /* Book.swift in Sources */,
 				B8C2462C2FACC746008D23EC /* House.swift in Sources */,
 				B8C246322FACC746008D23EC /* HousesListView.swift in Sources */,
 				B8C2462F2FACC746008D23EC /* HouseListViewModel.swift in Sources */,
@@ -304,6 +334,39 @@
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B8C2463F2FACCBE3008D23EC /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8C2463A2FACC9D7008D23EC /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		B8C246412FACCBE3008D23EC /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8C2463A2FACC9D7008D23EC /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		B8C246432FACCBE3008D23EC /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8C2463A2FACC9D7008D23EC /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		B8C246452FACCBE3008D23EC /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8C2463A2FACC9D7008D23EC /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		B8C246472FACCBE3008D23EC /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8C2463A2FACC9D7008D23EC /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		B8C246492FACCBE3008D23EC /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8C2463A2FACC9D7008D23EC /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B8C2461B2FACC746008D23EC /* Project object */;
 }
