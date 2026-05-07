@@ -22,6 +22,7 @@
 		B8C246482FACCBE3008D23EC /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246472FACCBE3008D23EC /* Storage */; };
 		B8C2464A2FACCBE3008D23EC /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246492FACCBE3008D23EC /* Supabase */; };
 		B8C2464C2FACCC31008D23EC /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2464B2FACCC31008D23EC /* Book.swift */; };
+		B8C2464F2FACD059008D23EC /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2464E2FACD059008D23EC /* Logger.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -35,6 +36,7 @@
 		B8C246352FACC746008D23EC /* RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = RELEASE.md; sourceTree = "<group>"; };
 		B8C2463C2FACCB0C008D23EC /* Supabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Supabase.swift; sourceTree = "<group>"; };
 		B8C2464B2FACCC31008D23EC /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
+		B8C2464E2FACD059008D23EC /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -77,6 +79,7 @@
 				B8C246262FACC746008D23EC /* ReadFromDatabaseExampleApp.swift */,
 				B8C246282FACC746008D23EC /* Assets.xcassets */,
 				B8C246352FACC746008D23EC /* RELEASE.md */,
+				B8C2464D2FACD03B008D23EC /* Logging */,
 				B8C2463B2FACCAEE008D23EC /* Helpers */,
 				B8C2462A2FACC746008D23EC /* Model */,
 				B8C2462D2FACC746008D23EC /* ViewModels */,
@@ -124,6 +127,14 @@
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B8C2464D2FACD03B008D23EC /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				B8C2464E2FACD059008D23EC /* Logger.swift */,
+			);
+			path = Logging;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -215,6 +226,7 @@
 				B8C246322FACC746008D23EC /* HousesListView.swift in Sources */,
 				B8C2462F2FACC746008D23EC /* HouseListViewModel.swift in Sources */,
 				B8C246272FACC746008D23EC /* ReadFromDatabaseExampleApp.swift in Sources */,
+				B8C2464F2FACD059008D23EC /* Logger.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
