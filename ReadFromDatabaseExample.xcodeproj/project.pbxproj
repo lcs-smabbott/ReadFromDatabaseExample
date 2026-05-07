@@ -23,6 +23,7 @@
 		B8C2464A2FACCBE3008D23EC /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = B8C246492FACCBE3008D23EC /* Supabase */; };
 		B8C2464C2FACCC31008D23EC /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2464B2FACCC31008D23EC /* Book.swift */; };
 		B8C2464F2FACD059008D23EC /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C2464E2FACD059008D23EC /* Logger.swift */; };
+		B8C246512FACD10A008D23EC /* BookListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C246502FACD10A008D23EC /* BookListViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -37,6 +38,7 @@
 		B8C2463C2FACCB0C008D23EC /* Supabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Supabase.swift; sourceTree = "<group>"; };
 		B8C2464B2FACCC31008D23EC /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
 		B8C2464E2FACD059008D23EC /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		B8C246502FACD10A008D23EC /* BookListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookListViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,6 +103,7 @@
 			isa = PBXGroup;
 			children = (
 				B8C2462E2FACC746008D23EC /* HouseListViewModel.swift */,
+				B8C246502FACD10A008D23EC /* BookListViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -224,6 +227,7 @@
 				B8C2464C2FACCC31008D23EC /* Book.swift in Sources */,
 				B8C2462C2FACC746008D23EC /* House.swift in Sources */,
 				B8C246322FACC746008D23EC /* HousesListView.swift in Sources */,
+				B8C246512FACD10A008D23EC /* BookListViewModel.swift in Sources */,
 				B8C2462F2FACC746008D23EC /* HouseListViewModel.swift in Sources */,
 				B8C246272FACC746008D23EC /* ReadFromDatabaseExampleApp.swift in Sources */,
 				B8C2464F2FACD059008D23EC /* Logger.swift in Sources */,
